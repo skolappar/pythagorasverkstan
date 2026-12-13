@@ -187,7 +187,7 @@ function startKvadrat() {
     if (a * a + b * b === target) b = b < 7 ? b + 1 : b - 1;   // never start on the answer
     delete hA.dataset.locked; delete hB.dataset.locked;
     $('kv-check').disabled = false;
-    $('kv-q').innerHTML = `Dra de orangea punkterna. Bygg en rätvinklig triangel där kvadraten på hypotenusan blir <b>${target} rutor</b>.`;
+    $('kv-q').innerHTML = `Dra de orange punkterna. Bygg en rätvinklig triangel där kvadraten på hypotenusan blir <b>${target} rutor</b>.`;
     draw(); fit();
     $('kv-check').onclick = () => {
       if (locked) return;
@@ -389,7 +389,7 @@ function startKartan() {
     let done = false; let hinted = false;
     kp.show(false);
     const nm = (k) => `<b>${names[k]} (${names[k][0]})</b>`;
-    $('ka-q').innerHTML = `<span class="tag">${stext}</span> Dra det orangea hörnet så att du får en rätvinklig triangel med fågelvägen från ${nm(0)} till ${nm(1)} som hypotenusa.`;
+    $('ka-q').innerHTML = `<span class="tag">${stext}</span> Dra det orange hörnet så att du får en rätvinklig triangel med fågelvägen från ${nm(0)} till ${nm(1)} som hypotenusa.`;
     svg.innerHTML = '';
     // the map
     S('rect', { x: 0, y: 0, width: 10, height: 7, class: 'map' }, svg);
